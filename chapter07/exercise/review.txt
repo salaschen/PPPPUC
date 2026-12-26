@@ -1,0 +1,63 @@
+1. What is the purpose of working on the program after the first version works? Give a list of reasons.
+Answer: 1) Fix bugs. 2) Add more features. 3) add comment. 4) Add testing. 5) Restructure.
+
+2. Why does 1+2; q typed into the calculator not quit after it receives an error?
+Answer: It does quit.
+
+3. Why did we choose to make a constant cahracter called number?
+Answer: Use a more declarative name in other parts of the code.
+
+4. We split main() into two separate function. What does the new function do and why did we split main()?
+Answer: the new function handles reading the token and calculate the expressions. We want to separate the calculations and the handing of errors.
+
+5. Why do we split code into multiple functions? State principles.
+Answer: 1) To reflect the nature of the grammar. 2) easier to manage and test.
+
+6. What is the purpose of commenting and how should it be done?
+Answer: to explain the why.
+
+7. What does narrow_cast do?
+Answer: signal that a narrowing conversion where data loss could occur.
+
+8. What is the use of symbolic constants?
+Answer: to make the code more undstandable.
+
+9. Why do we care about code layout?
+Answer: Shows the structure of the program.
+
+10. How do we handle % of floating-point numbers?
+Answer: use fmode.
+
+11. What does is_declared() do and how does it work?
+Answer: check if a name has been registered as a variable. It just look into the variable table and see if the name has been used.
+
+12. The input representation for let is more than one character. How is it accepted as a single token in the modified code?
+Answer: It's read from the cin as a string. We have registered a token type for "let" in the Token_stream.h.
+
+13. What are the rules for what names can and cannot be in the calculator program?
+Answer: start with letter, and follow by letter or numbers. Cannot be key word (let, quit, exit, sqrt, etc).
+
+14. Why is it a good idea to build a program incrementally?
+Answer: Catch bugs earlier. 
+
+15. When do you start to test?
+Answer: As soon as the program starts to run.
+
+16. When do you retest?
+Answer: 1) when new feature is added. 2) when a bug is fixed.
+
+17. How do you decide what should be a separate function?
+Answer: Does it naturally reflect a part of the program. Is it too complex. Is it being used by other parts of the program.
+
+18. How do you choose names for variables and functions? List possible reasons.
+Answer: 1) declarative. 2) short. 3) not reserved. 4) for function names, specify the action.
+
+19. Why do you add comments?
+Answer: When it's not obvious the purpose of the code.
+
+20. What should be in comments and what should not?
+Answer: It's really an art.
+
+21. When do we consider a program finished?
+Answer: when a new program can fulfill what the current program does.
+

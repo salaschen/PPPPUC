@@ -1,0 +1,97 @@
+1. Name four major types of errors and briefly define each one.
+Answer: 
+1) syntax error. Like missing a semi-colon.
+2) linking error. Can compile the code, but when linking, the code will fail. It can be that the dependent object files cannot be located by the linker.
+3) Casting error. Like narrow casting an int to a char.
+4) Logic error. That's when the logic of the code doesn't reflect what the actual process requires.
+
+2. What kinds of errors can we ignore in student programs?
+Answer: Logic errors. Because we're focus on learning the syntax and language features at the moment.
+
+3. What guarantees should every completed project offer?
+Answer: It does the process correctly.
+
+4. List three approaches we can take to eliminate errors in programs and produce acceptable software.
+Answer: 
+1) Ample testing.
+2) careful design.
+3) Care implementation.
+
+5. Why do we hate debugging?
+Answer: I don't hate debugging, I think it's fun. But I guess it's because it's hard.
+
+6.What is a syntax error? Give five examples.
+Answer:
+in a = 0;
+int a = 0
+int a = ;
+int a 0;
+a = 0;
+
+7. What is a type error? Give five examples.
+Answer:
+string a = 5;
+int a = "hi";
+string a = "hi"; int b = a;
+int b = 3; string a = b;
+char a = 1024;
+
+8. What is a linker error?
+Answer:
+1) use area() function in one source file, but there is no area implementation.
+2) use int area() function in one source but only define string area() in the object files. 
+3) use int area(int a) function in one source, but only define int area(string a) in the object files.
+
+9. What is a logic error? Give three example.
+1) if (true) do something that should be wrong; 
+2) Switch but don't have default case.
+3) Out of range access issue.
+
+10. List four potential sources of program errors discussed in the text.
+Answer: Syntax error, type error, linker error, logic error. Being hacked.
+
+11. How do you know if a result is plausible? What techniques do you have to answer such questions?
+Answer: Use common sense. Use knowledge, does it fit into the reasonable range. Check the code, see if there is any error.
+Use other similar process on the same input, see if similiar result can be computed.
+
+12. Compare and contrast having the caller of a function handle a run-time error vs. the called function's handling the run-time error.
+Answer: called - clean for the caller. But may lose control.
+Caller handle - messy, overall speaking more codes are required. But caller can customize how the run-time error is handled.
+
+13. Why is using exceptions a better idea than returning an "error value"?
+Answer: The return type can be simpler. Like if a function intends to return a string, it has to adapt to be able to return an error value as well. 
+Second is the caller may not has any knowledge in how to interpret the error value. Or the return value can simply be ignored. While the exception if not handled, will propagate to the next level and eventually crash the program if never handled properly.
+
+14. How do you test if an input operation succeeded?
+Answer: if (cin). If the input operation failed, the cin will be in the incorrect state and evaluated to false.
+
+15. Describe the process of how exceptions are thrown and caught.
+Answer: use throw exception to manually throw. Use try {} catch (ExceptionType& e) { } to catch exception, and handle appropriately.
+
+16. Why, with a vector called v, is v[v.size()] a range error? What would be the result of calling this?
+Answer: because index starts with 0. v[v.size()] essentially means access the element that is after the last element in the vector. Which can potentially access a memory address that's not valid.
+
+17. Define pre-condition and post-condition; give an example, preferably a computation that requires a loop.
+Answer: pre-condition is a set of requirements that the function argument need to satisfy.
+post-condition: a set of requirements that the return value needs to satisfy.
+
+For example: int withdrwa(int balance, int amount) {}. returns the successful amount.
+pre: balance >= amount > 0. balance <= a certain threshold.
+post: result >= 0. Cannot withdraw negative money (that's not deposit)
+
+18. When would you not test a pre-condition?
+Answer: When you don't have any arguments.
+
+19. When would you not test a post-condition?
+Answer: When you don't return any values.
+
+20. What are the steps in debuging a program?
+Answer: No set steps, use your knowledge and experience.
+
+21. Why does commenting help when debugging?
+Answer: commenting helps with understanding the code, understanding the code helps debugging the code.
+
+22. How does testing differ from debugging?
+Answer: testing is trying to catch any bugs before happening. Debugging is trying to catch a bug once it's existence is known.
+
+

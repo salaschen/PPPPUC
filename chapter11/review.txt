@@ -1,0 +1,56 @@
+1. Why is I/O tricky for a programmer?
+Answer: Because the input may be random.
+
+2. What does the notation << hex do?
+Answer: Set the format of integer output to be in hexadecimal format.
+
+3. What are hexadecimal numbers used for in computer science? Why?
+Answer: One hexadecimal digit correspondes to exactly 4 binary digits, so it can be used to compress a binary number to a short hexadecimal number. It can be used to represent memory address, amount other things.
+
+4. Name some of the options you may want to implement for formatting integer output.
+Answer: hex, dec, oct, setw.
+
+5. What is a manipulator?
+Answer: Terms such as hex and oct that are used to change the behavior of a stream called manipulator.
+
+6. What is the prefix for decimal? For octal? Hexadecimal?
+Answer: decimal: nothing. octal: 0. hexadecimal: 0x.
+
+7. What is the default output format for floating-point values?
+Answer: 6 digites, if cannot fit the whole number, then it will use the scientific.
+
+8. What is a field?
+Answer: a property of a class.
+
+9. Explain what setprecision() and setw() do.
+Answer: setprecision() sets the number of digits to represent a floating point number.
+setw() sets the width to represent the output of a field.
+
+10. What is the purpose of file open modes?
+Answer: Allow different operations in each mode. And may allow to read the file in binary form.
+
+11. Which of the following manipulators does not "stick": hex, scientific, setprecision(), showbase, setw?
+Answer: setw.
+
+12. What is the difference between character I/O and binary I/O?
+Answer: binary I/O reads bytes into the stream, character I/O reads characters.
+
+13. Give an example of when it would probably be beneficial to use a binary file instead of text file?
+Answer: When reading a non-text file, like an image file, audio file, video file, database file, etc.
+
+14. Give two examples where a stringstream can be useful.
+Answer: when it needs to read words separated by whitespace.
+
+15. What is a file position.
+Answer: When read, states from where the next character will be read from. When write, where the next character will be written to.
+
+16. What happens if you position a file position beyond the end of file?
+Answer: It's undefined behaviour, and it's up to the operating system to decide what to do.
+
+17. When would you prefer line-oriented input to type-specific input?
+Answer: when there are multiple types on the same line, and you want to handle-it line by line.
+
+18. What does isalnum(c) do?
+Answer: test if a character is alphabet or numeral.
+
+

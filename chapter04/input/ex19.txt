@@ -1,0 +1,7 @@
+Joe 17
+Barbar 22
+Bill 99
+Ada 84
+Jin 60
+Ada 50
+NoName 0

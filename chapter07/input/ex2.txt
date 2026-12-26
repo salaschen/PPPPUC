@@ -1,0 +1,5 @@
+# t = 2;
+sqrt(t) * t + 2;
+t = 100;
+sqrt(t) * t + 2;
+exit

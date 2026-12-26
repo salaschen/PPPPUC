@@ -1,0 +1,53 @@
+1. Why do we use graphics?
+Answer: because we need graphics in a game.
+
+2. When do we try not to use graphics?
+Answer: when writing a novel.
+
+3. Why is graphics interesting for a programmer?
+Answer: Because we want to write games!
+
+4. What is a window?
+Answer: is a visual representation of a program.
+
+5. In which namespace do we keep our graphics interface classes (our graphics library)?
+Answer: Graph_lib
+
+6. What header files do you need to do basic graphics using our graphics library?
+Answer: Graph.h and Simple_window.h
+
+7. what is the simplest window to use?
+Answer: a blank window.
+
+8. What is the minimal window?
+Answer: a blank window.
+
+9. What's a window label?
+Answer: a label shown on the top-right serves as identification of the window.
+
+10. How do you label a window?
+Answer: win.set_label("New label");
+
+11. How do screen coordinates work? Window coordinates? Mathematical coordinates?
+Answer: top left is zero. Going horizontally to the right, increases x-axis, going vertically down, increases y-axis.
+
+12. What are examples of simple "shapes" that we can display?
+Answer: Point, line, axis, text, polygon, rectangle, function, color, image.
+
+13. What command attaches a shape to a window?
+Answer: win.attach(shape);
+
+14. Which basic shape would you use to draw a hexagon?
+Answer: polygon
+
+15. How do you write text somewhere in a window?
+Answer: Use the Text class to create an object, then attach to the window.
+
+16. How would you put a photo of your best friend in a window (using a program you wrote yourself)?
+Answer: Use the Image class.
+
+17. You made a Window object, but nothing appears on your screen. What are some possible reasons for that?
+Answer: syntactic error, hasn't called the wait_for_button() function.
+
+18. You have made a shape, but it doesn't appear in the window. What are some possible reasons for that>?
+Answer: haven't attached, shape is transparent, shape is out of bounds, shape is an empty pixel, other thing appear on top of the shape.

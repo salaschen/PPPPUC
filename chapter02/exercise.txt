@@ -1,0 +1,41 @@
+// Terms
+
+<< : output operator
+
+c++: a programming language that builds on C but with extra features like class, template, smart pointers, exceptions, etc.
+
+comment: the text that used to describe the purpose of the code, which would be ignored by the compiler and has no effect on the final compiled code.
+
+compiler: the application that translate human readable source code, to machine understandable object code.
+
+compile-time error: the error that occurs during the compilation stage.
+
+cout: the output text stream // textbook: standard output stream
+
+executable: the program that can run on the target machine.
+
+function: a block of code that fullfil some purposes. It normally associates with a name, and can accept parameter. Some function returns some value to its caller.
+
+header: a file that contains definitions of terms.
+
+IDE: integrated development environment. A tool that allows users can edit, compile, debug and run their code.
+
+#include : instruction that specify which header to be included in this source code.
+
+library: a collection of functions that are useful to other users.
+
+linker: a tool that links different compiled codes together.
+
+main() : the program that every c++ executable needs, it's the entry program.
+
+object code: the product of the compiler compiling the source code.
+
+output: the result of the function
+
+program: something that can run by the machine.
+
+source code: a human readable format of instructions.
+
+statement: one line of source code which does something.
+
+

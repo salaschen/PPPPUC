@@ -1,0 +1,74 @@
+1. Why don't we "just" use a commercial or open-source graphics library directly?
+Answer: Because if we solely rely on one liabrary, every time this library updates, we may needs to drastically update our code. If we add an abstraction layer, we may need to just update the layer, not the client code.
+
+2. About how many classes from our graphics interface library do you need to do simple grapichs output.
+Answer: Shape, Line, Point. Simple_Window. So just 4.
+
+3. What are the header files needed to use the graphics interface library.
+Answer: Graph.h, Simple_window.h.
+
+4. What classes define closed shapes?
+Answer: Polygon, Circle, Ellipse, Closed_polyline, Rectangle.
+
+5. Why don't we just use Line for every shape?
+Answer: The Line class is not powerful enough.
+
+6. What do the arguments to Point indicate?
+Answer: the location.
+
+7. What are the components of Line_style?
+Answer: width and line style.
+
+8. What are the components of Color?
+Answer: integer value representing the color code, visibility flag. 
+
+9. What is RGB?
+Answer: Red green blue, the ratio of the 3 elemental color, used to specify the exact color.
+
+10. What are the differences between two Lines and a Lines containing two lines?
+Answer: two Line(s) are named, Lines are a collection of unnamed objections. Lines is a container.
+
+11. What properties can you set for every Shape?
+Answer: line style, line color, fill color, visibility.
+
+12. How many sides does a Closed_polyline defined by five Points have?
+Answer: 5.
+
+13. What do you see if you define a Shape but don't attach it to a Window?
+Answer: a blank window.
+
+14. How does a Rectangle differ from a Polygon with four Points (corners)?
+Answer: all the interior angles are right angles.
+
+15. How dow a Polygon differ from a Closed_polyline?
+Answer: Polygon don't allow lines to cross.
+
+16. What's on top: fill or outline?
+Answer: outline.
+
+17. Why didn't we bother defininig a Triangle class?
+Answer: Can easily be represented by Polygon.
+
+18. How do you move a Shape to another place in Window?
+Answer: Use the move function.
+
+19. How do you label a Shape with a line of text?
+Answer: Text 
+
+20. What properties can you set for a text string in a Text?
+Answer: Font and Font size, and label.
+
+21. What is a font and why do we care?
+Answer: Font is the style of a text. Important is correct style needs to be used in the correct scenario to give out a correct impression.
+
+22. What is Vector_ref for and how do we use it?
+Answer: It's for when you need a container to hold a list of Shapes. Just use it similar to a generic vector.
+
+23. What is the difference between a Circle and Ellipse?
+Answer: Circle is subset of Ellipse. We don't want Circle to be able to set the major and minor axis.
+
+24. What happends if you try to display an Image given a file name that doesn't refer toa file containing an image?
+Answer: You'll get a Bad_image.
+
+25. How do you display part of an image?
+Answer: use set_mask.

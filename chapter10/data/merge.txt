@@ -1,0 +1,10 @@
+apple
+apricot
+banana
+blueberry
+cherry
+coconut
+grape
+kiwi
+orange
+pear

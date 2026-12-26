@@ -1,0 +1,111 @@
+1. What do we mean by "Programming is understanding"?
+Answer: The purpose for programming is to implement a solution to the problem at hand. To make this solution aligns best with the problem structually, functionally, logically, etc, we need to fully understand the problem, and the nature of the solution.
+
+2. The chapter details the creation of a calculator program. Write a short analysis of what the calculator should be able to do.
+Answer:
+1) It should expect correct input from users.
+2) It should compute and produce correct output.
+3) It should accept decimal numbers.
+4) It should produce the results under 1 second.
+5) When there is an error, meaningful error message will display.
+
+3. How do you break a problem up into smaller manageable parts?
+Answer: 
+1) I can divide the solution into a number of steps. Where each step can be implemented as a independent module.
+2) I can divide problems into smaller subproblems, and impelement the solution to each subproblem separately.
+
+4. Why is creating a small, limited version of a program a good idea?
+Answer:
+1) It's easier to implement.
+2) we can get something running really fast.
+3) We can build the bigger program based on the smaller program.
+4) It's easier to test, so that we can ensure its correctness.
+
+5. Why is feature creep a bad idea?
+Answer:
+1) That might be a feature we never need.
+2) Delay the shipping of the software.
+3) It might introduce unnecessary complexities.
+
+6. What are the three main phases of software development?
+Answer:
+1) Analysis
+2) Design
+3) Develop
+
+7. What is a "use case"?
+Answer: a situation that the program can be used, and the expected behaviour of the program in this situation.
+
+8. What is the purpose of testing?
+Answer: To discover bugs.
+
+9. According to the outline in the chapter, describe the difference between a Term, an Expression, a Number, and a Primary.
+Answer: A number is a floating point literal.
+A primary can be a Number or an expression enclosed by parenthesis.
+A Term is a mathmatical computation involves multiplication, and/or division, and/or modulation.
+A Expression is a mathematical computation involves one or more of addition, subtracion, multiplication, division and modulation.
+
+10. In the chapter, an input was broken down into its component Terms, Expression, Primary, and Numbers. Do this for (17+4)/(5-1).
+Number: 17, 4, 5, 1
+Primary: above and (17+4), (5-1)
+Term: (17+4)/(5-1)
+Expression: 17+4, 5-1, (17+4)/(5-1)
+
+11. Why does the program not have a function called number()?
+Answer: Token_stream::get is responsible for reading a number as a Token.
+
+12. What is a token?
+Answer: It's a base unit that constructs more complex units.
+
+13. What is a grammar? A grammar rule?
+Answer: Grammar is how a sentence should be constructed and interpreted.
+A grammar rule is the specific rule that we can break a sentence / expression down into smaller components.
+
+14. What is a class? What do we use classes for?
+Answer: A class is construct we define to represent a type of objects. 
+We use classes when we expect to use a type of objects with certain properties and functions. We define them once, and use it 
+everywhere without the need to redefine them over and over.
+
+15. How can we provide a default value for a member of a class?
+Answer: We use the {} to provide a default value when we define that member.
+
+16. In the expression function, why is the default for the switch-statement to "put back" the token?
+Answer: we may encounter ")", "q" or ";" which serves some purposes but not part of the expression, so we put them back.
+
+17. What is "look-ahead"?
+Answer: sometimes you look a bit further in the input to make a decision on how to process the current input.
+
+18. What does putback() do and why is it useful?
+Answer: There maybe situation that we don't know how to process a token in the current function, so we need to put that token back, exit the function, and hopefully the next function knows how to deal with the token.
+
+19. Why is the remainder (modulus) operation, %, difficult to implement in the term()?
+Answer: because we don't know how to process floating-point numbers with the %.
+
+20. What do we use the two data members of the Token class for?
+Answer: to tell what kind of operator the Token stands for, and if it's a number, we need to use the Token::value to represent the number.
+
+21: Why do we (sometimes) split a class's members into private and public members?
+Answer: we just need to expose the interface, not the implementation.
+
+22. What happens in the Token_stream class when there is a token in the buffer and the get() function is called?
+Answer: It will return the token in the buffer.
+
+23. Why were the ';' and 'q' characters added to the switch-statement in the get() function of the Token_stream class?
+Answer: so that the program can recognize them as valid tokens, otherwise it'll be reported as bad token so that the program can recognize them as valid tokens, otherwise it'll be reported as bad token
+
+24. When should we start testing our program?
+Answer: any time.
+
+25. What is a "user-defined type"? Why would we want one?
+Answer: A type that's not defined in the language or the standard library.
+We want one because we need one.
+
+26. What is the interface to a C++ "user-defined type"?
+Answer: the public members.
+
+27. Why do we want to rely o libraries of code?
+Answer: Because we're lazy and stupid.
+
+
+
+

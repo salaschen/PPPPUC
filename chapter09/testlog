@@ -1,0 +1,403 @@
+g++ -Wall -std=c++2a -ggdb ./src/Chrono.cpp ./src/Chrono_test.cpp -o Chrono_test
+mv Chrono_test ./bin
+./bin/Chrono_test
+*******************
+Original: 27/6/2026, Saturday
+next work day: 29/6/2026, Monday
+*******************
+*******************
+Original: 28/6/2026, Sunday
+next work day: 29/6/2026, Monday
+*******************
+*******************
+Original: 29/6/2026, Monday
+next work day: 30/6/2026, Tuesday
+*******************
+*******************
+Original: 30/6/2026, Tuesday
+next work day: 1/7/2026, Wednesday
+*******************
+*******************
+Original: 1/7/2026, Wednesday
+next work day: 2/7/2026, Thursday
+*******************
+*******************
+Original: 2/7/2026, Thursday
+next work day: 3/7/2026, Fridy
+*******************
+*******************
+Original: 3/7/2026, Fridy
+next work day: 6/7/2026, Monday
+*******************
+*******************
+Original: 4/7/2026, Saturday
+next work day: 6/7/2026, Monday
+*******************
+*******************
+Original: 5/7/2026, Sunday
+next work day: 6/7/2026, Monday
+*******************
+*******************
+Original: 6/7/2026, Monday
+next work day: 7/7/2026, Tuesday
+*******************
+*******************
+Original: 7/7/2026, Tuesday
+next work day: 8/7/2026, Wednesday
+*******************
+*******************
+Original: 8/7/2026, Wednesday
+next work day: 9/7/2026, Thursday
+*******************
+*******************
+Original: 9/7/2026, Thursday
+next work day: 10/7/2026, Fridy
+*******************
+*******************
+Original: 10/7/2026, Fridy
+next work day: 13/7/2026, Monday
+*******************
+*******************
+Original: 11/7/2026, Saturday
+next work day: 13/7/2026, Monday
+*******************
+*******************
+Original: 12/7/2026, Sunday
+next work day: 13/7/2026, Monday
+*******************
+*******************
+Original: 13/7/2026, Monday
+next work day: 14/7/2026, Tuesday
+*******************
+*******************
+Original: 14/7/2026, Tuesday
+next work day: 15/7/2026, Wednesday
+*******************
+*******************
+Original: 15/7/2026, Wednesday
+next work day: 16/7/2026, Thursday
+*******************
+*******************
+Original: 16/7/2026, Thursday
+next work day: 17/7/2026, Fridy
+*******************
+*******************
+Original: 17/7/2026, Fridy
+next work day: 20/7/2026, Monday
+*******************
+*******************
+Original: 18/7/2026, Saturday
+next work day: 20/7/2026, Monday
+*******************
+*******************
+Original: 19/7/2026, Sunday
+next work day: 20/7/2026, Monday
+*******************
+*******************
+Original: 20/7/2026, Monday
+next work day: 21/7/2026, Tuesday
+*******************
+*******************
+Original: 21/7/2026, Tuesday
+next work day: 22/7/2026, Wednesday
+*******************
+*******************
+Original: 22/7/2026, Wednesday
+next work day: 23/7/2026, Thursday
+*******************
+*******************
+Original: 23/7/2026, Thursday
+next work day: 24/7/2026, Fridy
+*******************
+*******************
+Original: 24/7/2026, Fridy
+next work day: 27/7/2026, Monday
+*******************
+*******************
+Original: 25/7/2026, Saturday
+next work day: 27/7/2026, Monday
+*******************
+*******************
+Original: 26/7/2026, Sunday
+next work day: 27/7/2026, Monday
+*******************
+*******************
+Original: 27/7/2026, Monday
+next work day: 28/7/2026, Tuesday
+*******************
+*******************
+Original: 28/7/2026, Tuesday
+next work day: 29/7/2026, Wednesday
+*******************
+*******************
+Original: 29/7/2026, Wednesday
+next work day: 30/7/2026, Thursday
+*******************
+*******************
+Original: 30/7/2026, Thursday
+next work day: 31/7/2026, Fridy
+*******************
+*******************
+Original: 31/7/2026, Fridy
+next work day: 3/8/2026, Monday
+*******************
+*******************
+Original: 1/8/2026, Saturday
+next work day: 3/8/2026, Monday
+*******************
+*******************
+Original: 2/8/2026, Sunday
+next work day: 3/8/2026, Monday
+*******************
+*******************
+Original: 3/8/2026, Monday
+next work day: 4/8/2026, Tuesday
+*******************
+*******************
+Original: 4/8/2026, Tuesday
+next work day: 5/8/2026, Wednesday
+*******************
+*******************
+Original: 5/8/2026, Wednesday
+next work day: 6/8/2026, Thursday
+*******************
+*******************
+Original: 6/8/2026, Thursday
+next work day: 7/8/2026, Fridy
+*******************
+*******************
+Original: 7/8/2026, Fridy
+next work day: 10/8/2026, Monday
+*******************
+*******************
+Original: 8/8/2026, Saturday
+next work day: 10/8/2026, Monday
+*******************
+*******************
+Original: 9/8/2026, Sunday
+next work day: 10/8/2026, Monday
+*******************
+*******************
+Original: 10/8/2026, Monday
+next work day: 11/8/2026, Tuesday
+*******************
+*******************
+Original: 11/8/2026, Tuesday
+next work day: 12/8/2026, Wednesday
+*******************
+*******************
+Original: 12/8/2026, Wednesday
+next work day: 13/8/2026, Thursday
+*******************
+*******************
+Original: 13/8/2026, Thursday
+next work day: 14/8/2026, Fridy
+*******************
+*******************
+Original: 14/8/2026, Fridy
+next work day: 17/8/2026, Monday
+*******************
+*******************
+Original: 15/8/2026, Saturday
+next work day: 17/8/2026, Monday
+*******************
+*******************
+Original: 16/8/2026, Sunday
+next work day: 17/8/2026, Monday
+*******************
+*******************
+Original: 17/8/2026, Monday
+next work day: 18/8/2026, Tuesday
+*******************
+*******************
+Original: 18/8/2026, Tuesday
+next work day: 19/8/2026, Wednesday
+*******************
+*******************
+Original: 19/8/2026, Wednesday
+next work day: 20/8/2026, Thursday
+*******************
+*******************
+Original: 20/8/2026, Thursday
+next work day: 21/8/2026, Fridy
+*******************
+*******************
+Original: 21/8/2026, Fridy
+next work day: 24/8/2026, Monday
+*******************
+*******************
+Original: 22/8/2026, Saturday
+next work day: 24/8/2026, Monday
+*******************
+*******************
+Original: 23/8/2026, Sunday
+next work day: 24/8/2026, Monday
+*******************
+*******************
+Original: 24/8/2026, Monday
+next work day: 25/8/2026, Tuesday
+*******************
+*******************
+Original: 25/8/2026, Tuesday
+next work day: 26/8/2026, Wednesday
+*******************
+*******************
+Original: 26/8/2026, Wednesday
+next work day: 27/8/2026, Thursday
+*******************
+*******************
+Original: 27/8/2026, Thursday
+next work day: 28/8/2026, Fridy
+*******************
+*******************
+Original: 28/8/2026, Fridy
+next work day: 31/8/2026, Monday
+*******************
+*******************
+Original: 29/8/2026, Saturday
+next work day: 31/8/2026, Monday
+*******************
+*******************
+Original: 30/8/2026, Sunday
+next work day: 31/8/2026, Monday
+*******************
+*******************
+Original: 31/8/2026, Monday
+next work day: 1/9/2026, Tuesday
+*******************
+*******************
+Original: 1/9/2026, Tuesday
+next work day: 2/9/2026, Wednesday
+*******************
+*******************
+Original: 2/9/2026, Wednesday
+next work day: 3/9/2026, Thursday
+*******************
+*******************
+Original: 3/9/2026, Thursday
+next work day: 4/9/2026, Fridy
+*******************
+*******************
+Original: 4/9/2026, Fridy
+next work day: 7/9/2026, Monday
+*******************
+*******************
+Original: 5/9/2026, Saturday
+next work day: 7/9/2026, Monday
+*******************
+*******************
+Original: 6/9/2026, Sunday
+next work day: 7/9/2026, Monday
+*******************
+*******************
+Original: 7/9/2026, Monday
+next work day: 8/9/2026, Tuesday
+*******************
+*******************
+Original: 8/9/2026, Tuesday
+next work day: 9/9/2026, Wednesday
+*******************
+*******************
+Original: 9/9/2026, Wednesday
+next work day: 10/9/2026, Thursday
+*******************
+*******************
+Original: 10/9/2026, Thursday
+next work day: 11/9/2026, Fridy
+*******************
+*******************
+Original: 11/9/2026, Fridy
+next work day: 14/9/2026, Monday
+*******************
+*******************
+Original: 12/9/2026, Saturday
+next work day: 14/9/2026, Monday
+*******************
+*******************
+Original: 13/9/2026, Sunday
+next work day: 14/9/2026, Monday
+*******************
+*******************
+Original: 14/9/2026, Monday
+next work day: 15/9/2026, Tuesday
+*******************
+*******************
+Original: 15/9/2026, Tuesday
+next work day: 16/9/2026, Wednesday
+*******************
+*******************
+Original: 16/9/2026, Wednesday
+next work day: 17/9/2026, Thursday
+*******************
+*******************
+Original: 17/9/2026, Thursday
+next work day: 18/9/2026, Fridy
+*******************
+*******************
+Original: 18/9/2026, Fridy
+next work day: 21/9/2026, Monday
+*******************
+*******************
+Original: 19/9/2026, Saturday
+next work day: 21/9/2026, Monday
+*******************
+*******************
+Original: 20/9/2026, Sunday
+next work day: 21/9/2026, Monday
+*******************
+*******************
+Original: 21/9/2026, Monday
+next work day: 22/9/2026, Tuesday
+*******************
+*******************
+Original: 22/9/2026, Tuesday
+next work day: 23/9/2026, Wednesday
+*******************
+*******************
+Original: 23/9/2026, Wednesday
+next work day: 24/9/2026, Thursday
+*******************
+*******************
+Original: 24/9/2026, Thursday
+next work day: 25/9/2026, Fridy
+*******************
+*******************
+Original: 25/9/2026, Fridy
+next work day: 28/9/2026, Monday
+*******************
+*******************
+Original: 26/9/2026, Saturday
+next work day: 28/9/2026, Monday
+*******************
+*******************
+Original: 27/9/2026, Sunday
+next work day: 28/9/2026, Monday
+*******************
+*******************
+Original: 28/9/2026, Monday
+next work day: 29/9/2026, Tuesday
+*******************
+*******************
+Original: 29/9/2026, Tuesday
+next work day: 30/9/2026, Wednesday
+*******************
+*******************
+Original: 30/9/2026, Wednesday
+next work day: 1/10/2026, Thursday
+*******************
+*******************
+Original: 1/10/2026, Thursday
+next work day: 2/10/2026, Fridy
+*******************
+*******************
+Original: 2/10/2026, Fridy
+next work day: 5/10/2026, Monday
+*******************
+*******************
+Original: 3/10/2026, Saturday
+next work day: 5/10/2026, Monday
+*******************
+*******************
+Original: 4/10/2026, Sunday
+next work day: 5/10/2026, Monday
+*******************
