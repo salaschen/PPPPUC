@@ -17,6 +17,9 @@ void Star::draw_lines() const {
     Graph_lib::Lines lines;
 
     fl_color(fill_color().as_int());
+
+    bool toFill = fill_color().visibility();
+    bool toDraw = color().visibility();
     fl_begin_complex_polygon();
     fl_vertex(top.x, top.y);
     for (int i = 1 ; i < num_points; i++) {
@@ -26,10 +29,14 @@ void Star::draw_lines() const {
         Point p1 = cur;
         Point p2 = Point(std::round(center.x+dx), std::round(center.y-dy));
         Point p3 = getConcavePoint(p1, p2, center);
-        fl_vertex(p3.x,p3.y);
-        fl_vertex(p2.x,p2.y);
-        lines.add(p1,p3);
-        lines.add(p3,p2);
+        if (toFill) {
+            fl_vertex(p3.x,p3.y);
+            fl_vertex(p2.x,p2.y);
+        }
+        if (toDraw) {
+            lines.add(p1,p3);
+            lines.add(p3,p2);
+        }
         cur = p2;
     }
     
@@ -37,22 +44,27 @@ void Star::draw_lines() const {
     Point p1 = cur;
     Point p2 = top;
     Point p3 = getConcavePoint(p1, p2, center);
-    fl_vertex(p3.x,p3.y);
-    fl_line(p1.x,p1.y,p3.x,p3.y);
-    fl_line(p3.x,p3.y,p2.x,p2.y);
-    lines.add(p1,p3);
-    lines.add(p3,p2);
+    if (toFill) {
+        fl_vertex(p3.x,p3.y);
+    }
+    if (toDraw) {
+        lines.add(p1,p3);
+        lines.add(p3,p2);
+    }
     fl_end_complex_polygon();
     fl_color(color().as_int());
 
-    lines.draw_lines();
+    lines.set_color(color());
+    if (toDraw) {
+        lines.draw_lines();
+    }
     return;
 }
 
 Point getConcavePoint(Point p1, Point p2, Point c) {
     double m_x = (p1.x+p2.x)/2.0;
     double m_y = (p1.y+p2.y)/2.0;
-    Point p3 = Point(std::round(c.x+m_x)/2.0, std::round((c.y+m_y)/2.0));
+    Point p3 = Point(std::round((c.x+m_x)/2.0), std::round((c.y+m_y)/2.0));
     return p3;
 }
 

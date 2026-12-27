@@ -44,8 +44,39 @@ void test2() {
     }
 }
 
+void test3() {
+    Simple_window win {Point(100,100), 1200, 900, "Star"};
+    win.color(Color::white);
+    
+    Star st1 (Point(200,200), 6, 100);
+    st1.set_fill_color(Color(Color::black, Color::invisible)); // no fill
+    st1.set_color(Color::red); // red line                                               
+    win.attach(st1);
+
+    Star st2 (Point(400,200), 6, 100);
+    st2.set_fill_color(Color::green); // fill with green
+    st2.set_color(Color(Color::black, Color::invisible)); // no line                                               
+    win.attach(st2);
+
+    Star st3 (Point(300,400), 6, 100);
+    st3.set_fill_color(Color(Color::red, Color::invisible)); // no fill
+    st3.set_color(Color(Color::black, Color::invisible)); // no line 
+    win.attach(st3);
+
+    Star st4 (Point(500,400), 6, 100);
+    st4.set_fill_color(Color(Color::magenta, Color::visible)); // fill with magenta
+    st4.set_color(Color(Color::black, Color::visible)); //  draw line 
+    win.attach(st4);
+
+
+    win.wait_for_button();
+}
+
 int main() {
-    test2();
+    test1();
+    // test2();
+    test3();
     cout << "Star!\n";
     return 0;
 }
+
