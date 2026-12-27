@@ -1,4 +1,4 @@
-INCLUDE_PATH=~/Fun/CPP/PPPUCPP/headers
+INCLUDE_PATH=~/Fun/CPP/PPPPUC/headers
 FLAGS =-I ${INCLUDE_PATH} -std=c++2a -ggdb 
 FLAGS += -g -O1
 FLAGS += -fsanitize=address,undefined
@@ -41,15 +41,21 @@ lib_src=${arc_src} ${box_src} ${ex5_src} ${ex6_src} ${dl_src} ${reg_hex_src} ${r
 poly_src=${src}/Poly.cpp
 poly=${bin}/Poly
 
+ex19_src=${src}/ex19.cpp
+ex19=${bin}/ex19
+star_src=${src}/Star.cpp
 
-all: ${drill} ${ex} ${ex14} ${poly}
+all: ${drill} ${ex} ${ex14} ${poly} ${ex19}
 
-run_exec=${poly}
+run_exec=${ex19}
 run: ${run_exec}
 	${run_exec}
 
 clean:
 	cd ${bin}; rm *; cd ..
+
+${ex19}: ${ex19_src} ${star_src}
+	${CC} ${FLAGS} ${GUI_files} ${Loader_Flags} ${ex19_src} ${star_src} -o ${ex19} 
 
 ${poly}: ${poly_src}
 	${CC} ${FLAGS} ${GUI_files} ${Loader_Flags} ${poly_src} -o ${poly} 
