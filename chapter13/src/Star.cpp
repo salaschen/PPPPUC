@@ -20,8 +20,10 @@ void Star::draw_lines() const {
 
     bool toFill = fill_color().visibility();
     bool toDraw = color().visibility();
-    fl_begin_complex_polygon();
-    fl_vertex(top.x, top.y);
+    if (toFill) {
+        fl_begin_complex_polygon();
+        fl_vertex(top.x, top.y);
+    }
     for (int i = 1 ; i < num_points; i++) {
         cur_angle -= theta;
         double dx = dist * std::cos(cur_angle/180.0*std::numbers::pi);
@@ -46,14 +48,14 @@ void Star::draw_lines() const {
     Point p3 = getConcavePoint(p1, p2, center);
     if (toFill) {
         fl_vertex(p3.x,p3.y);
+        fl_end_complex_polygon();
     }
     if (toDraw) {
         lines.add(p1,p3);
         lines.add(p3,p2);
     }
-    fl_end_complex_polygon();
+    
     fl_color(color().as_int());
-
     lines.set_color(color());
     if (toDraw) {
         lines.draw_lines();
