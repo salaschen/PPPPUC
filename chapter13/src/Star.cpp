@@ -1,45 +1,58 @@
 #include "Star.h"
+#include <numbers>
+#include <cmath>
 
 using Graph_lib::Point;
-using Graph_lib::Polygon;
 
-Point getConcavePoint(Point& p1, Point& p2, Point c);
+Point getConcavePoint(Point p1, Point p2, Point c);
 
 void Star::draw_lines() const {
-    vector<Point> points; // remembering all pointy-points.
+    Point center = point(0);
     double theta = 360.0 / num_points;
-    points.push_back(Point(center.x, center.y-dist)); // First point is 90 degress up.
+
+    Point top (Point(center.x, center.y-dist));
+    Point cur = top;
     double cur_angle = 90;                                           
 
-    Polygon poly;
-    poly.add(points[points.size()-1]);
+    Graph_lib::Lines lines;
+
+    fl_color(fill_color().as_int());
+    fl_begin_complex_polygon();
+    fl_vertex(top.x, top.y);
     for (int i = 1 ; i < num_points; i++) {
         cur_angle -= theta;
         double dx = dist * std::cos(cur_angle/180.0*std::numbers::pi);
         double dy = dist * std::sin(cur_angle/180.0*std::numbers::pi);
-        
-        Point p1 = points[points.size()-1];
-        Point p2 = Point(center.x+dx, center.y-dy);
+        Point p1 = cur;
+        Point p2 = Point(std::round(center.x+dx), std::round(center.y-dy));
         Point p3 = getConcavePoint(p1, p2, center);
-        poly.add(p3);
-        poly.add(p2);
-        points.push_back(p2);
+        fl_vertex(p3.x,p3.y);
+        fl_vertex(p2.x,p2.y);
+        lines.add(p1,p3);
+        lines.add(p3,p2);
+        cur = p2;
     }
     
     // last point with the first point
-    Point p1 = points[points.size()-1];
-    Point p2 = points[0];
+    Point p1 = cur;
+    Point p2 = top;
     Point p3 = getConcavePoint(p1, p2, center);
-    poly.add(p3);
+    fl_vertex(p3.x,p3.y);
+    fl_line(p1.x,p1.y,p3.x,p3.y);
+    fl_line(p3.x,p3.y,p2.x,p2.y);
+    lines.add(p1,p3);
+    lines.add(p3,p2);
+    fl_end_complex_polygon();
+    fl_color(color().as_int());
 
-    poly.set_fill_color(fill_color());
-    poly.draw_lines();
+    lines.draw_lines();
     return;
 }
 
-Point getConcavePoint(Point& p1, Point& p2, Point c) {
-    Point m = Point((p1.x+p2.x)/2.0, (p1.y+p2.y)/2.0);
-    Point p3 = Point((c.x+m.x)/2.0, (c.y+m.y)/2.0);
+Point getConcavePoint(Point p1, Point p2, Point c) {
+    double m_x = (p1.x+p2.x)/2.0;
+    double m_y = (p1.y+p2.y)/2.0;
+    Point p3 = Point(std::round(c.x+m_x)/2.0, std::round((c.y+m_y)/2.0));
     return p3;
 }
 
