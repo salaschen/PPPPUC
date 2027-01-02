@@ -1,0 +1,68 @@
+1. What is an application domain?
+Answer: The set of ideas/classes/functions to serve a particular purpose.
+
+2. What are ideals for naming?
+Answer: Easy to understand, and unique to the context.
+
+3. What can we name?
+Answer: class, class members (functions/data), variable, arguments, namespace.
+
+4. What services does a Shape offer.
+Answer: storing points, draw itself, moving, add more points.
+
+5. How does an abstract class differ from a clas that is not abstract?
+Answer: cannot create an instance for abstract class, abstract class may have virtual functions, abstract class may have protected constructor.
+
+6. How can you make a class abstract.
+Answer: 1) make the constructor as protected. 2) have a pure virtual function.
+
+7. What is controlled by access control?
+Answer: access.
+
+8. What good can it do to make a data member private?
+Answer: prevent inadvertent modification.
+
+9. What is a virtual function and how does it differ from a non-virtual function?
+Answer: it can be overriden by a sub-class. It can be pure virtual, meaning there is no implementation.
+
+10. What is a base class?
+Answer: a class that other class can derive from.
+
+11. What makes a class derived?
+Answer: by stating it has a base class.
+
+12. What is an object layout.
+Answer: How the object is stored in the memory.
+
+13. What can you do to make a class easier to test?
+Answer: Honestly has no idea.
+
+14. What is an inheritance diagram?
+Answer: a diagram that shows the inheritance relationship between classes.
+
+15. What is the difference between a protected member and a private one?
+Answer: protected member can be accessed by itself and the derived class. Private data member can
+only be accessed by this class.
+
+16. What members of a class can be accessed from a class derived from it?
+Answer: public, protected.
+
+17. How does a pure virtual function differ from other virtual functions?
+Answer: It doesn't have implementation.
+
+18. Why would you make a member function virtual?
+Answer: I can explicitly state that I expect the derived class will implement their own version of this function.
+
+19. Why would you make a virtual member function pure?
+Answer: I want to make an abstract class.
+
+20. What does overriding mean?
+Answer: I implement a different behaviour for a virtual function in the base class.
+
+21. How does interface inheritance differ from implementation inheritance?
+Answer: interface inheritance, for functions that expect the base class, it can still accept derived class. Implementation inheritance is, derived class doesn't need to re-implement functions / data members that are already defined.
+
+22. What is object-oriented programming?
+Answer: All entities are instances of a certain class.
+
+

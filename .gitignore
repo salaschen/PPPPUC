@@ -1,3 +1,6 @@
 # IDEs & Editors
 *.swp
 *~
+
+# Build Directories
+*.exe

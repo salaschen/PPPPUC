@@ -1,0 +1,27 @@
+Chapter 14 - Graphics Class Design
+
+- We aim for simplicity and extensibility.
+
+- one key decision is to provide a lot of ”little" classes with few operations.
+
+- Where we want greater convenience, we can always provide it in the form of added nonmember functions or yet another class.
+
+- add() uses pass-by-value and attach() uses pass-by-reference (share a single object).
+
+- We can't create an object, attach it, allow the object to be destroyed, and expect the resulting program to work.
+
+- The Shape's constructors are protected. That means that they can only used directly from classes derived fro Shape. The purpose of that protected: is to ensure that we don't make Shape objects directly.
+
+- A class is abstract if it can be used only as a base class.
+
+- A class that can be used to create objects - that is, the opposite of an abstract class - is called concrete class.
+
+- Note the way we use const to indicate that the readout functions do not modify their Shape.
+
+- When you design a class that is meant to be a base class in a hierarchy, disable it's copy constructor and copy assignment using=delete as was done for Shape.
+
+- When you want to override a virtual function, you must use exactly the same name and type as in the base class.
+
+- How to create an abstract class:
+-- 1. declaring it's constructor protected.
+-- 2. have pure virtual function like "virtual void f()=0;"
