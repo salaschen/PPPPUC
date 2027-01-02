@@ -1,7 +1,8 @@
 #include "Graph.h"
 #include "std_lib_facilities.h"
 #include "Simple_window.h"
-#include <math.h>
+#include <cmath>
+#include <numbers>
 
 void draw_eyes(const Circle& c);
 void draw_eyes(const Circle& c) {
@@ -23,7 +24,7 @@ void draw_eyes(const Circle& c) {
     c2.draw_lines();
 }
 void draw_hat(const Circle& c) {
-    int hat_height = std::round(c.radius() / 3);
+    int hat_height = std::round(c.radius() / 3.0);
     int x = c.center().x - c.radius();
     int y = c.center().y - c.radius();
 
@@ -44,7 +45,7 @@ void Smiley::draw_lines() const {
     Circle::draw_lines();
     draw_eyes(*this);
     // draw mouth
-    fl_arc(center().x - radius()/2, center().y, radius(), radius()/2, 0, -180);
+    fl_arc(center().x - radius()/2, center().y, radius(), radius()/2, 180, 360);
 }
 
 class Smiley_Hat: public Smiley {
